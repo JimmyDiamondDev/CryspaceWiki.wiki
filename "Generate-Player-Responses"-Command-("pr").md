@@ -12,7 +12,7 @@ When these responses are generated, they will be presented in a way identical to
 For example:
 [c,1]This is a test script. Select 1,2, or 3 for various responses.
 
-_[pr,1]This is the first option!|This is the second option!|This is the third option!_
+**[pr,1]This is the first option!|This is the second option!|This is the third option!**
 
 [dv,playerSelectsOption,LAST_SELECTION]
 
