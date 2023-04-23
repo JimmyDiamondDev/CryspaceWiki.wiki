@@ -1,6 +1,7 @@
 The Set Online Status command is important for maintaining how your characters appear in the Cryspace world.
 
 For example:
+
 [ss,0,0] //The first character defined in the custom story is set to "Offline" (this is done by default).
 
 [ss,0,1] //The first character defined in the custom story is set to "Online" (this must be explicitly defined).
