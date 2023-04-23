@@ -1,0 +1,9 @@
+The "Send Chat Message" command is the very core of creating an engaging Cryspace story. It can be used in both the standard "Website View" as well as the "Scene View" perspectives.
+
+**Overview:**
+This command allows you to send chat messages from a specific character, or even the player's character (assuming you are in Scene View) to move your story along. It is the "bread and butter" of any Cryspace story, and is practically a necessity. There are three arguments to the command which go as follows:
+* The first argument is the index of the character sending the message. If this is the player's character, it will be written as "mc", otherwise, it will be written as a numeric index corresponding to the amount of characters in your story (including deleted characters).
+* The second argument is the message you've defined in the editor for the character to send.
+* The third argument is the WPM (words per minute) your character will send this message. This will be set to a default value if you are sending this message whilst in a "Scene View" block.
+
+When your character sends a message, it will be presented in one of two ways - the first being, it will be sent in the Website View, assuming this command is not presented whilst in a Scene View block. This will give the player a notification of the message being sent (assuming they are not already active on the relevant character's chat), and the character will type out the message in accordance to their set "Words Per Minute" and present it to the player. If they are in a Scene View block, this message will be presented to them in the Scene View context, in that it will appear to them immediately. Please be sure to use the "Spawn Character" or "Friend Request" command prior to calling this if you are not in Scene View to ensure the message appears to the player, otherwise, the message may not appear properly.
