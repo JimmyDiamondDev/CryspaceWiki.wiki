@@ -11,15 +11,25 @@ When these responses are generated, they will be presented in a way identical to
 
 For example:
 [c,1]This is a test script. Select 1,2, or 3 for various responses.
+
 _[pr,1]This is the first option!|This is the second option!|This is the third option!_
+
 [dv,playerSelectsOption,LAST_SELECTION]
+
 [neval,playerSelectsOption]
+
 [ncond,1]
+
 [c,1]You selected the first option!
+
 [ncond,2]
+
 [c,2]You selected the second option!
+
 [ncond,3]
+
 [c,2]You selected the third option!
+
 [endneval]
 
 While you don't have to use, "dv", "neval", or "endneval" to run this command, it is recommended if you'd like the player responses to branch off into another section of dialogue or run its own unique events. In other words, you can run it independently, but this is only recommended if all three responses lead to the same result. Combining it with the aforementioned commands tends to be the most common and practical use.
